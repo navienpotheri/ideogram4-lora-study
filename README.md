@@ -2,16 +2,16 @@
 
 A research and training suite for parameter-efficient fine-tuning (LoRA) of the open-weight **Ideogram 4** text-to-image model. 
 
-The primary goal of this project is to perform supervised fine-tuning against a custom multimodal dataset (52,419 image-text pairs) to empirically study how custom styles, subjects, and semantic distributions influence the base open-source model's output.
+The primary goal of this project is to perform supervised fine-tuning against a custom multimodal dataset (52,419 image-text pairs) to understand empirically how the custom dataset influences the open-source model's weights. This serves as mechanistic interpretability research to guide the design and training of future frontier image generation models.
 
 ---
 
 ## 🔬 Project Overview & Motivation
 
 Image generation models represent complex manifolds of visual data. By using Low-Rank Adaptation (LoRA), we freeze the base Ideogram 4 weights and inject trainable rank decomposition matrices. This allows us to:
-1. **Empirically measure style influence**: Understand how specific aesthetic, color-palette, and lighting features from the custom dataset shift the model's baseline distributions.
-2. **Analyze text-image alignment**: Evaluate changes in prompt adherence by comparing baseline CLIP text encoder outputs with our fine-tuned CLIP adapter.
-3. **Execute CPU-friendly training runs**: Optimize local execution using latent caching and precision benchmarking (`bfloat16` and `FP8`).
+1. **Analyze Weight Influence**: Empirically measure how weight distributions are altered when adapting the base model to the custom dataset.
+2. **Mechanistic Interpretability**: Study the internal representation changes and activations inside the diffusion transformer and CLIP text encoders to extract design rules for future frontier model training.
+3. **Optimize CPU Training Pipelines**: Pre-calculate text and image latents to run efficient local CPU fine-tuning iterations.
 
 ---
 

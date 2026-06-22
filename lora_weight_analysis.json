@@ -1,0 +1,750 @@
+[
+  {
+    "layer": 0,
+    "module": "to_q",
+    "frob_norm": 0.011697427916363232,
+    "singular_values": [
+      0.011339387462262259,
+      0.00287195261785485
+    ],
+    "effective_rank": 1.4760100326199213,
+    "dominant_ratio": 0.7979112031895599
+  },
+  {
+    "layer": 0,
+    "module": "to_v",
+    "frob_norm": 0.21812468911248953,
+    "singular_values": [
+      0.2095009531565549,
+      0.06072668792973333
+    ],
+    "effective_rank": 1.5347932822936559,
+    "dominant_ratio": 0.7752758093671762
+  },
+  {
+    "layer": 1,
+    "module": "to_q",
+    "frob_norm": 0.013437413917247374,
+    "singular_values": [
+      0.012653962697268777,
+      0.004521207896078641
+    ],
+    "effective_rank": 1.633694054910403,
+    "dominant_ratio": 0.7367590690581046
+  },
+  {
+    "layer": 1,
+    "module": "to_v",
+    "frob_norm": 0.20690159167470495,
+    "singular_values": [
+      0.20325386763375575,
+      0.03867989050457614
+    ],
+    "effective_rank": 1.3673046163709361,
+    "dominant_ratio": 0.8401219788333139
+  },
+  {
+    "layer": 2,
+    "module": "to_q",
+    "frob_norm": 0.01653357388940189,
+    "singular_values": [
+      0.01637321529727188,
+      0.0022971474453098908
+    ],
+    "effective_rank": 1.2751815793274937,
+    "dominant_ratio": 0.8769628915633894
+  },
+  {
+    "layer": 2,
+    "module": "to_v",
+    "frob_norm": 0.19281138385304372,
+    "singular_values": [
+      0.15582491279507735,
+      0.11355538866884429
+    ],
+    "effective_rank": 1.9519393794853832,
+    "dominant_ratio": 0.5784569693784648
+  },
+  {
+    "layer": 3,
+    "module": "to_q",
+    "frob_norm": 0.024806964674209068,
+    "singular_values": [
+      0.023603973998336105,
+      0.007631376535942213
+    ],
+    "effective_rank": 1.585424305236429,
+    "dominant_ratio": 0.7556814184759225
+  },
+  {
+    "layer": 3,
+    "module": "to_v",
+    "frob_norm": 0.16741321440618306,
+    "singular_values": [
+      0.15978818908154785,
+      0.04994916403554833
+    ],
+    "effective_rank": 1.5695389422985848,
+    "dominant_ratio": 0.7618489825812679
+  },
+  {
+    "layer": 4,
+    "module": "to_q",
+    "frob_norm": 0.031184226486087072,
+    "singular_values": [
+      0.026963459149197136,
+      0.015666137119441786
+    ],
+    "effective_rank": 1.868755514421887,
+    "dominant_ratio": 0.63250561838028
+  },
+  {
+    "layer": 4,
+    "module": "to_v",
+    "frob_norm": 0.2564727039596378,
+    "singular_values": [
+      0.23201291879359767,
+      0.10930806644179268
+    ],
+    "effective_rank": 1.7711024346684126,
+    "dominant_ratio": 0.6797499387082546
+  },
+  {
+    "layer": 5,
+    "module": "to_q",
+    "frob_norm": 0.042811418326092796,
+    "singular_values": [
+      0.041681884735021636,
+      0.009769238661640192
+    ],
+    "effective_rank": 1.4443434997301465,
+    "dominant_ratio": 0.8101258433887951
+  },
+  {
+    "layer": 5,
+    "module": "to_v",
+    "frob_norm": 0.18516838762152674,
+    "singular_values": [
+      0.18216884748766138,
+      0.03319401722258318
+    ],
+    "effective_rank": 1.3527201183643076,
+    "dominant_ratio": 0.8458693551126217
+  },
+  {
+    "layer": 6,
+    "module": "to_q",
+    "frob_norm": 0.04427994696318449,
+    "singular_values": [
+      0.04114662903425636,
+      0.016360581352131837
+    ],
+    "effective_rank": 1.6866711551303988,
+    "dominant_ratio": 0.715503825655846
+  },
+  {
+    "layer": 6,
+    "module": "to_v",
+    "frob_norm": 0.24544233175703925,
+    "singular_values": [
+      0.2344149710006515,
+      0.07274310681498442
+    ],
+    "effective_rank": 1.5661196760546017,
+    "dominant_ratio": 0.7631737138990475
+  },
+  {
+    "layer": 7,
+    "module": "to_q",
+    "frob_norm": 0.058649259064823024,
+    "singular_values": [
+      0.055515318407298384,
+      0.01891520581408006
+    ],
+    "effective_rank": 1.6105606936249857,
+    "dominant_ratio": 0.7458676260586231
+  },
+  {
+    "layer": 7,
+    "module": "to_v",
+    "frob_norm": 0.18137822876708928,
+    "singular_values": [
+      0.15425827236094888,
+      0.09540674650621872
+    ],
+    "effective_rank": 1.8947201780748038,
+    "dominant_ratio": 0.6178609765231902
+  },
+  {
+    "layer": 8,
+    "module": "to_q",
+    "frob_norm": 0.021654647325020832,
+    "singular_values": [
+      0.016374247719322787,
+      0.014170665559432433
+    ],
+    "effective_rank": 1.9896448530760005,
+    "dominant_ratio": 0.5360711804905173
+  },
+  {
+    "layer": 8,
+    "module": "to_v",
+    "frob_norm": 0.26350920723130167,
+    "singular_values": [
+      0.260935264855882,
+      0.03674084716306731
+    ],
+    "effective_rank": 1.276134296177921,
+    "dominant_ratio": 0.8765744187067034
+  },
+  {
+    "layer": 9,
+    "module": "to_q",
+    "frob_norm": 0.03084876775143859,
+    "singular_values": [
+      0.02797445637514417,
+      0.01300293283445518
+    ],
+    "effective_rank": 1.7644645109547523,
+    "dominant_ratio": 0.6826803003982226
+  },
+  {
+    "layer": 9,
+    "module": "to_v",
+    "frob_norm": 0.34382151930915583,
+    "singular_values": [
+      0.30936515535766945,
+      0.15002145776715187
+    ],
+    "effective_rank": 1.785215136848538,
+    "dominant_ratio": 0.6734309327242214
+  },
+  {
+    "layer": 10,
+    "module": "to_q",
+    "frob_norm": 0.033538357264440224,
+    "singular_values": [
+      0.028761722810085148,
+      0.017250643726918126
+    ],
+    "effective_rank": 1.8821991289311848,
+    "dominant_ratio": 0.6250867967626679
+  },
+  {
+    "layer": 10,
+    "module": "to_v",
+    "frob_norm": 0.24298791174726375,
+    "singular_values": [
+      0.2139402167592446,
+      0.11520724329790871
+    ],
+    "effective_rank": 1.8348969502144972,
+    "dominant_ratio": 0.6499828882838589
+  },
+  {
+    "layer": 11,
+    "module": "to_q",
+    "frob_norm": 0.03678507894444487,
+    "singular_values": [
+      0.03077840051452924,
+      0.020145274749088646
+    ],
+    "effective_rank": 1.916443831622564,
+    "dominant_ratio": 0.6044025761141141
+  },
+  {
+    "layer": 11,
+    "module": "to_v",
+    "frob_norm": 0.2230631480844743,
+    "singular_values": [
+      0.1874789943815812,
+      0.1208668469805809
+    ],
+    "effective_rank": 1.910823337485807,
+    "dominant_ratio": 0.6080153166761251
+  },
+  {
+    "layer": 12,
+    "module": "to_q",
+    "frob_norm": 0.03510810444950688,
+    "singular_values": [
+      0.02884947906877768,
+      0.020007162604868383
+    ],
+    "effective_rank": 1.936566694246446,
+    "dominant_ratio": 0.5904924710439007
+  },
+  {
+    "layer": 12,
+    "module": "to_v",
+    "frob_norm": 0.27866753073542583,
+    "singular_values": [
+      0.27090892425443885,
+      0.06529890845551851
+    ],
+    "effective_rank": 1.4556029110784685,
+    "dominant_ratio": 0.8057781464245328
+  },
+  {
+    "layer": 13,
+    "module": "to_q",
+    "frob_norm": 0.030156555239343727,
+    "singular_values": [
+      0.02400394108020252,
+      0.018254551118056968
+    ],
+    "effective_rank": 1.963652037525576,
+    "dominant_ratio": 0.5680264446631433
+  },
+  {
+    "layer": 13,
+    "module": "to_v",
+    "frob_norm": 0.3300617929310156,
+    "singular_values": [
+      0.31648092712595205,
+      0.09370490872059252
+    ],
+    "effective_rank": 1.5444391795432992,
+    "dominant_ratio": 0.7715549867118068
+  },
+  {
+    "layer": 14,
+    "module": "to_q",
+    "frob_norm": 0.04511995878775047,
+    "singular_values": [
+      0.04055803474544987,
+      0.019770091011302362
+    ],
+    "effective_rank": 1.787731438524503,
+    "dominant_ratio": 0.6722906477980614
+  },
+  {
+    "layer": 14,
+    "module": "to_v",
+    "frob_norm": 0.24196292395001337,
+    "singular_values": [
+      0.1828699707683512,
+      0.1584444077827371
+    ],
+    "effective_rank": 1.9898095932987878,
+    "dominant_ratio": 0.5357816202899258
+  },
+  {
+    "layer": 15,
+    "module": "to_q",
+    "frob_norm": 0.03844203748873254,
+    "singular_values": [
+      0.03560037474735833,
+      0.014505294348367037
+    ],
+    "effective_rank": 1.698873085569107,
+    "dominant_ratio": 0.7105059245760174
+  },
+  {
+    "layer": 15,
+    "module": "to_v",
+    "frob_norm": 0.24571472941685468,
+    "singular_values": [
+      0.20657206596893962,
+      0.13305528855976445
+    ],
+    "effective_rank": 1.9104819649042406,
+    "dominant_ratio": 0.6082315314548107
+  },
+  {
+    "layer": 16,
+    "module": "to_q",
+    "frob_norm": 0.03805216421050866,
+    "singular_values": [
+      0.034449809954280056,
+      0.01616099610845516
+    ],
+    "effective_rank": 1.7689998008018941,
+    "dominant_ratio": 0.6806809184500519
+  },
+  {
+    "layer": 16,
+    "module": "to_v",
+    "frob_norm": 0.30319254903476,
+    "singular_values": [
+      0.2964360833966473,
+      0.06365037510220499
+    ],
+    "effective_rank": 1.410511172163297,
+    "dominant_ratio": 0.8232358546123781
+  },
+  {
+    "layer": 17,
+    "module": "to_q",
+    "frob_norm": 0.03497530789453688,
+    "singular_values": [
+      0.02756077661560261,
+      0.021533131557265568
+    ],
+    "effective_rank": 1.970298919513988,
+    "dominant_ratio": 0.5613889307519851
+  },
+  {
+    "layer": 17,
+    "module": "to_v",
+    "frob_norm": 0.35847799324871926,
+    "singular_values": [
+      0.33707229500684055,
+      0.12201942297212466
+    ],
+    "effective_rank": 1.6401135508674376,
+    "dominant_ratio": 0.7342155865732359
+  },
+  {
+    "layer": 18,
+    "module": "to_q",
+    "frob_norm": 0.06157790083626218,
+    "singular_values": [
+      0.060049255997501556,
+      0.013635421722376613
+    ],
+    "effective_rank": 1.4318733856299926,
+    "dominant_ratio": 0.8149490213662407
+  },
+  {
+    "layer": 18,
+    "module": "to_v",
+    "frob_norm": 0.2855719574021343,
+    "singular_values": [
+      0.25989029277729436,
+      0.11835699630616983
+    ],
+    "effective_rank": 1.7543673309497045,
+    "dominant_ratio": 0.6870909594806028
+  },
+  {
+    "layer": 19,
+    "module": "to_q",
+    "frob_norm": 0.04577135099236615,
+    "singular_values": [
+      0.03825539451745553,
+      0.025130486704005816
+    ],
+    "effective_rank": 1.917774776848407,
+    "dominant_ratio": 0.6035317925737527
+  },
+  {
+    "layer": 19,
+    "module": "to_v",
+    "frob_norm": 0.4211330787898181,
+    "singular_values": [
+      0.3864162205414415,
+      0.1674382708745494
+    ],
+    "effective_rank": 1.7296277846978945,
+    "dominant_ratio": 0.6976854508366002
+  },
+  {
+    "layer": 20,
+    "module": "to_q",
+    "frob_norm": 0.04210899003147663,
+    "singular_values": [
+      0.031076260050204974,
+      0.028415367369841144
+    ],
+    "effective_rank": 1.996006947066566,
+    "dominant_ratio": 0.5223635895987208
+  },
+  {
+    "layer": 20,
+    "module": "to_v",
+    "frob_norm": 0.44236013342291236,
+    "singular_values": [
+      0.40745874297647783,
+      0.17222038327087016
+    ],
+    "effective_rank": 1.717209820133513,
+    "dominant_ratio": 0.7029039420726286
+  },
+  {
+    "layer": 21,
+    "module": "to_q",
+    "frob_norm": 0.04785164237988981,
+    "singular_values": [
+      0.04297071190918512,
+      0.02105463361045933
+    ],
+    "effective_rank": 1.7902355005961044,
+    "dominant_ratio": 0.671151581618575
+  },
+  {
+    "layer": 21,
+    "module": "to_v",
+    "frob_norm": 0.34073667154345,
+    "singular_values": [
+      0.2749088781824482,
+      0.20131216563083515
+    ],
+    "effective_rank": 1.95334705354788,
+    "dominant_ratio": 0.5772715879608092
+  },
+  {
+    "layer": 22,
+    "module": "to_q",
+    "frob_norm": 0.03379794744311735,
+    "singular_values": [
+      0.027305013139006087,
+      0.01991827072931857
+    ],
+    "effective_rank": 1.9522332980360961,
+    "dominant_ratio": 0.5782108083618708
+  },
+  {
+    "layer": 22,
+    "module": "to_v",
+    "frob_norm": 0.37781756427266655,
+    "singular_values": [
+      0.3593536485963916,
+      0.11666647810485978
+    ],
+    "effective_rank": 1.5873998811707417,
+    "dominant_ratio": 0.7549127199445512
+  },
+  {
+    "layer": 23,
+    "module": "to_q",
+    "frob_norm": 0.03436671784725218,
+    "singular_values": [
+      0.028148727561694016,
+      0.01971599432567808
+    ],
+    "effective_rank": 1.9397911115991302,
+    "dominant_ratio": 0.588089232565255
+  },
+  {
+    "layer": 23,
+    "module": "to_v",
+    "frob_norm": 0.380609528755274,
+    "singular_values": [
+      0.2727345854013553,
+      0.26547967776321896
+    ],
+    "effective_rank": 1.9996366673203159,
+    "dominant_ratio": 0.5067397950357904
+  },
+  {
+    "layer": 24,
+    "module": "to_q",
+    "frob_norm": 0.03273585452079896,
+    "singular_values": [
+      0.026358645671662486,
+      0.019412830024565255
+    ],
+    "effective_rank": 1.954980658268444,
+    "dominant_ratio": 0.575874936753128
+  },
+  {
+    "layer": 24,
+    "module": "to_v",
+    "frob_norm": 0.46986907997523586,
+    "singular_values": [
+      0.4651572267835064,
+      0.06637549764673721
+    ],
+    "effective_rank": 1.2796944344754917,
+    "dominant_ratio": 0.8751243440036813
+  },
+  {
+    "layer": 25,
+    "module": "to_q",
+    "frob_norm": 0.03031666765592259,
+    "singular_values": [
+      0.026390148142849342,
+      0.014921810170288602
+    ],
+    "effective_rank": 1.8569005249487018,
+    "dominant_ratio": 0.6388016743921046
+  },
+  {
+    "layer": 25,
+    "module": "to_v",
+    "frob_norm": 0.6177459442064194,
+    "singular_values": [
+      0.603457590930487,
+      0.13209461583218934
+    ],
+    "effective_rank": 1.417774627865341,
+    "dominant_ratio": 0.820414357243837
+  },
+  {
+    "layer": 26,
+    "module": "to_q",
+    "frob_norm": 0.032612649592809365,
+    "singular_values": [
+      0.02561632391082569,
+      0.020183876306572774
+    ],
+    "effective_rank": 1.9722528153611596,
+    "dominant_ratio": 0.5593059372935804
+  },
+  {
+    "layer": 26,
+    "module": "to_v",
+    "frob_norm": 0.8730618219957487,
+    "singular_values": [
+      0.8672610193343071,
+      0.10047521768951342
+    ],
+    "effective_rank": 1.2286381951958787,
+    "dominant_ratio": 0.89617499702345
+  },
+  {
+    "layer": 27,
+    "module": "to_q",
+    "frob_norm": 0.02914005561683282,
+    "singular_values": [
+      0.022598553979348856,
+      0.01839696168921831
+    ],
+    "effective_rank": 1.979210355534089,
+    "dominant_ratio": 0.5512445351840283
+  },
+  {
+    "layer": 27,
+    "module": "to_v",
+    "frob_norm": 1.0009547415278748,
+    "singular_values": [
+      0.99847190011684,
+      0.07045749970160457
+    ],
+    "effective_rank": 1.1404313878458814,
+    "dominant_ratio": 0.9340859183837851
+  },
+  {
+    "layer": 28,
+    "module": "to_q",
+    "frob_norm": 0.035032288295316676,
+    "singular_values": [
+      0.0274778066907534,
+      0.0217308849951347
+    ],
+    "effective_rank": 1.9730887700588378,
+    "dominant_ratio": 0.5583933599810254
+  },
+  {
+    "layer": 28,
+    "module": "to_v",
+    "frob_norm": 0.9733464617929481,
+    "singular_values": [
+      0.9702818805489654,
+      0.07717776210291301
+    ],
+    "effective_rank": 1.1580830073279929,
+    "dominant_ratio": 0.9263191067605047
+  },
+  {
+    "layer": 29,
+    "module": "to_q",
+    "frob_norm": 0.028844717373086026,
+    "singular_values": [
+      0.024739297151959553,
+      0.014831887835345076
+    ],
+    "effective_rank": 1.8820256384351661,
+    "dominant_ratio": 0.6251846428126048
+  },
+  {
+    "layer": 29,
+    "module": "to_v",
+    "frob_norm": 0.7403128330243053,
+    "singular_values": [
+      0.7357585907196853,
+      0.0819901635725633
+    ],
+    "effective_rank": 1.220138769503789,
+    "dominant_ratio": 0.899736730698508
+  },
+  {
+    "layer": 30,
+    "module": "to_q",
+    "frob_norm": 0.029957628600731895,
+    "singular_values": [
+      0.023236689582523305,
+      0.018908087386746503
+    ],
+    "effective_rank": 1.9791224041511521,
+    "dominant_ratio": 0.5513539577980568
+  },
+  {
+    "layer": 30,
+    "module": "to_v",
+    "frob_norm": 0.9928498262384574,
+    "singular_values": [
+      0.9890388611094543,
+      0.08690747192876579
+    ],
+    "effective_rank": 1.1743947233390133,
+    "dominant_ratio": 0.919226945378066
+  },
+  {
+    "layer": 31,
+    "module": "to_q",
+    "frob_norm": 0.025576508821514736,
+    "singular_values": [
+      0.019058472640967303,
+      0.01705674130924551
+    ],
+    "effective_rank": 1.9938746762585784,
+    "dominant_ratio": 0.5277131312925532
+  },
+  {
+    "layer": 31,
+    "module": "to_v",
+    "frob_norm": 0.9869714747616743,
+    "singular_values": [
+      0.9841371911650979,
+      0.07474410317146697
+    ],
+    "effective_rank": 1.151026574965995,
+    "dominant_ratio": 0.929412197976075
+  },
+  {
+    "layer": 32,
+    "module": "to_q",
+    "frob_norm": 0.0378986443573647,
+    "singular_values": [
+      0.02980389630056494,
+      0.023410147573887336
+    ],
+    "effective_rank": 1.9715381072210865,
+    "dominant_ratio": 0.5600757644143937
+  },
+  {
+    "layer": 32,
+    "module": "to_v",
+    "frob_norm": 1.2671368561536107,
+    "singular_values": [
+      1.2610268936458324,
+      0.12428590316201706
+    ],
+    "effective_rank": 1.195222185747576,
+    "dominant_ratio": 0.9102831480020925
+  },
+  {
+    "layer": 33,
+    "module": "to_q",
+    "frob_norm": 0.037365575415889765,
+    "singular_values": [
+      0.03202741659574618,
+      0.01924657923795986
+    ],
+    "effective_rank": 1.8830028541282835,
+    "dominant_ratio": 0.6246327417043687
+  },
+  {
+    "layer": 33,
+    "module": "to_v",
+    "frob_norm": 1.092622317092906,
+    "singular_values": [
+      0.9712735991387758,
+      0.5004509200965437
+    ],
+    "effective_rank": 1.8143159437414913,
+    "dominant_ratio": 0.6599561170887004
+  }
+]
