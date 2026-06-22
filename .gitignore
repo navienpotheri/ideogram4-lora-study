@@ -1,0 +1,33 @@
+# Base Model Weights (Multi-GB files)
+weights_fp8/
+weights_bf16/
+
+# LoRA Training Checkpoints and Outputs
+lora_output/
+
+# Dataset & Latent Cache (Pre-computed VAE and CLIP embeddings)
+cache/
+
+# Generated Comparison Images
+inference_output/
+
+# Log Files
+*.log
+preprocess.log
+training.log
+
+# Temporary and Duplicate scripts
+* (1).py
+*2.py
+inspect2.py
+inspect_transformer.py
+
+# Python & IDE caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+.idea/
+.env
+.env.local
